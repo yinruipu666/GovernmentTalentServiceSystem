@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>政府人才服务系统</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 55%, #38bdf8 100%);
+      color: #1f2937;
+    }
+    .card {
+      width: min(92vw, 560px);
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 48px 40px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.35);
+    }
+    h1 { font-size: 30px; color: #1e3a8a; letter-spacing: 2px; }
+    .subtitle { margin-top: 12px; color: #6b7280; font-size: 15px; }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 28px;
+      padding: 8px 18px;
+      border-radius: 999px;
+      background: #ecfdf5;
+      color: #047857;
+      font-size: 14px;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10b981;
+    }
+    .footer { margin-top: 28px; color: #9ca3af; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>政府人才服务系统</h1>
+    <p class="subtitle">Government Talent Service System</p>
+    <div class="badge"><span class="dot"></span>站点已通过 GitHub Actions 自动部署</div>
+    <p class="footer">每次推送到 main 分支将自动同步至服务器</p>
+  </main>
+</body>
+</html>
